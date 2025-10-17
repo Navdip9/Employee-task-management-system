@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Task Management System</title>
+    <link href="https://fonts.googleapis.com/css?family=Lobster|Montserrat" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<link rel="stylesheet" href="css/nav.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        header {
+            background: #333;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            flex-wrap: wrap;
+        }
+
+        nav h1 {
+            font-size: 1.5rem;
+        }
+
+        #navli {
+            list-style: none;
+            display: flex;
+            padding: 0;
+            margin: 0;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        #navli li a {
+            text-decoration: none;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+
+        .homered {
+            background: red;
+        }
+
+        .divider {
+            height: 2px;
+            background: #ccc;
+        }
+
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .content img {
+            max-width: 100%;
+            height: auto;
+            margin: 20px;
+        }
+
+        h1, h2 {
+            font-family: cursive;
+            font-weight: 200;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav h1 {
+                margin-bottom: 10px;
+            }
+
+            .content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1 class="animate__animated animate__fadeInLeft">Employee Task Management System</h1>
+            <ul id="navli" class="animate__animated animate__fadeInRight">
+                <li><a class="homered" href="index.html">HOME</a></li>
+                <li><a class="homeblack" href="contact.html">CONTACT</a></li>
+                <li><a class="homeblack" href="elogin.html">LOG IN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="divider"></div>
+
+    <div class="content">
+        <img src="hero-banner.png" alt="Hero Banner" class="animate__animated animate__bounceIn">
+        <div>
+            <h1 class="animate__animated animate__flipInX">Welcome to Employee Task Management System.</h1>
+        </div>
+    </div>
+<script src="js/ux.js"></script>
+</body>
+ 
+</html>

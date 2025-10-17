@@ -1,0 +1,25 @@
+/* Shared Button Styles (no hover effects) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 16px;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  color: #fff;
+}
+
+.btn-edit { background: #2563EB; }      /* blue-600 */
+.btn-delete { background: #DC2626; }    /* red-600 */
+.btn-approve { background: #16A34A; }   /* green-600 */
+.btn-cancel { background: #6B7280; }    /* gray-500 */
+.btn-submit { background: #4F46E5; }    /* indigo-600 */
+.btn--blue { background: #2196F3; }     /* blue-500 */
+
+/* Make anchor buttons look consistent */
+a.btn { color: #fff !important; } 

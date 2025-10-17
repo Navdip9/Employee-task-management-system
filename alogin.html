@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/nav.css">
+    <title>Admin Login | Employee Management System</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+        header {
+            background: #333;
+            color: white;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            flex-wrap: wrap;
+        }
+        nav h1 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+        #navli {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        #navli li a {
+            color: white;
+            text-decoration: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+        }
+        .homered {
+            background: red;
+        }
+        .divider {
+            height: 2px;
+            background: #ccc;
+        }
+        .loginbox {
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .loginbox img {
+            width: 80px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+        .loginbox input[type="text"], 
+        .loginbox input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .loginbox input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Admin Login</h1>
+            <ul id="navli">
+                <li><a class="homeblack" href="index.html">HOME</a></li>
+                <li><a class="homeblack" href="elogin.html">Employee Login</a></li>
+                <li><a class="homered" href="alogin.html">Admin Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="divider"></div>
+
+    <div class="loginbox">
+        <img src="assets/admin.png" alt="Admin Avatar">
+        <h1>Admin Login</h1>
+        <form action="process/aprocess.php" method="POST">
+            <p>Email</p>
+            <input type="text" name="mailuid" placeholder="Enter Email Address" required>
+            <p>Password</p>
+            <input type="password" name="pwd" placeholder="Enter Password" required>
+            <input type="submit" name="login-submit" value="Login">
+        </form>
+    </div>
+<script src="js/ux.js"></script>
+</body>
+</html>

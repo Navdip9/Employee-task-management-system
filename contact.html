@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Employee Management System</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
+        integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf"
+        crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Lobster|Montserrat" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<link rel="stylesheet" href="css/nav.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        header {
+            background: #333;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            flex-wrap: wrap;
+        }
+
+        nav h1 {
+            font-size: 1.8rem;
+            margin: 0;
+        }
+
+        #navli {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            padding: 0;
+            margin: 0;
+            flex-wrap: wrap;
+        }
+
+        #navli li a {
+            text-decoration: none;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+
+        .homered {
+            background: red;
+        }
+
+        .divider {
+            height: 2px;
+            background: #ccc;
+        }
+
+        .con {
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1rem;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        td:first-child {
+            font-weight: bold;
+            width: 40%;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav h1 {
+                margin-bottom: 10px;
+            }
+            table {
+                font-size: 0.9rem;
+            }
+            td {
+                display: block;
+                width: 100%;
+                text-align: left;
+                border: none;
+                padding: 8px 0;
+            }
+            td:first-child {
+                font-weight: bold;
+                color: #333;
+            }
+            tr {
+                border-bottom: 1px solid #ccc;
+                display: block;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1 class="animate__animated animate__fadeInUp">Contact</h1>
+            <ul id="navli" class="animate__animated animate__fadeInDown">
+                <li><a class="homeblack" href="index.html">HOME</a></li>
+                <li><a class="homered" href="contact.html">CONTACT</a></li>
+                <li><a class="homeblack" href="elogin.html">LOG IN</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="divider"></div>
+
+    <div class="con">
+        <table>
+            <tr>
+                <td>Name :</td>
+                <td>Navdip , Pradip</td>
+            </tr>
+            <tr>
+                <td>Division :</td>
+                <td>D</td>
+            </tr>
+            <tr>
+                <td>Roll No :</td>
+                <td>35, 29</td>
+            </tr>
+            <tr>
+                <td>Enrollment No :</td>
+                <td>35, 29</td>
+            </tr>
+            <tr>
+                <td>Project Definition :</td>
+                <td>Employee Task Management System</td>
+            </tr>
+        </table>
+    </div>
+<script src="js/ux.js"></script>
+</body>
+</html>

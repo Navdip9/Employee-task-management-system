@@ -1,0 +1,69 @@
+/* Shared Navigation Styles */
+header {
+  background: #000 !important;
+  color: #fff !important;
+  padding: 10px 20px !important;
+  height: auto !important;
+}
+
+header h1 {
+  margin: 0 !important;
+  font-size: 26px !important;
+  line-height: 1.2 !important;
+  color: #fff !important;
+  float: none !important;
+}
+
+nav {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+}
+
+/* Normalize any UL under nav just in case */
+nav ul {
+  display: flex !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 12px !important;
+  flex-wrap: wrap !important;
+  float: none !important;
+}
+
+#navli {
+  display: flex !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 12px !important;
+  flex-wrap: wrap !important;
+}
+
+#navli li a, nav ul li a {
+  display: inline-block !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  padding: 10px 14px !important;
+  border-radius: 18px !important;
+}
+
+.homered {
+  background: red !important;
+}
+
+.homeblack {
+  background: transparent !important;
+}
+
+.divider {
+  height: 5px !important;
+  background: red !important;
+}
+
+@media (max-width: 768px) {
+  header { text-align: center; }
+  nav { justify-content: center !important; }
+} 
